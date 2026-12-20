@@ -3,7 +3,7 @@
 - This is my own NE555P LED Chaser .
 - It uses a 4017 IC to drive the LEDs and is fully custom made by me in KiCad.
 - It also functions as a keychain to hang around or a christmas ornament!!
-( shaped inspired by the classic joestar birthmark )
+( shape inspired by the classic joestar birthmark )
 
 ## 3D RENDER :
 ![3d-render of pcb front](./images/keychainfront.png)
