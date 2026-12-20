@@ -15,7 +15,7 @@
 
 ## PCB :
 
-![pcb image ](./images/keychainfront.png)
+![pcb image ](./images/PCB.png)
 
 ( i added the honey bee and the cool grid of lines as a silkscreen . text also exists at back in 3D render!!)
 
